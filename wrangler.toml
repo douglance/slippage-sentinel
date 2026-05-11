@@ -1,0 +1,9 @@
+name = "slippage-sentinel"
+main = "src/worker.ts"
+compatibility_date = "2026-05-11"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ADDRESS = "0x5220AdAC67a4C12e71a735AFAE8Db9F4175a0Af3"
+NETWORK = "base-sepolia"
+DEFAULT_PRICE = "1000"
